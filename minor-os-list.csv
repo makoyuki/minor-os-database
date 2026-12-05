@@ -206,134 +206,141 @@
 205,Linux 0.11 Rust版,教育用(Linux 0.11をRustで書き直し),活発,(リリースなし),,https://poseidon-fan.github.io/linux-0.11-rs/,未扱い,,
 206,SimpleKernel,教育用,更新少なめ,(リリースなし),,https://simple-xx.github.io/SimpleKernel/,未扱い,,
 207,BleskOS,ホビー(アセンブリ),活発,v2025u10,2025-03-29,http://bleskos.com,未扱い,,
-208,zedBSD(Kei/zedBSD),独自カーネル(POSIX、BSD由来ではない),活発,1.0.0 Beta 2 / nightly,2026-10-30(nightly-317),https://github.com/awemorris/zedBSD,扱い済み,3rd 2号,
-209,RenkuOS,デスクトップ(BeOS互換、Haikuのフォーク),活発,nightly,,https://renkuos.org/,系統は扱い済み,Haikuのフォーク(Haikuを扱い済み),
-210,UnixWare,Unix・SVR5系(商用),商用(継続),7.1.4,(未確認),https://www.xinuos.com/,扱い済み,1st 1号、1st 3号,
-211,SSS-PC,研究(並列分散OS),停滞,,,http://www.ssspc.org/,扱い済み,1st 1号,
-212,SkyOS,デスクトップ・独自(商用),開発終了,5.0 ベータ,(未確認),http://www.skyos.org/,扱い済み,1st 1号,開発終了後、最後のベータ版が無償公開された
-213,OS/2・eComStation,OS/2系デスクトップ(商用),開発終了,eComStation 2.1,2011,http://www.ecomstation.com/,扱い済み,1st 1号、1st 4号、2nd 5号,後継はArcaOS
-214,Jaluna-1/ChorusOS,RTOS・マイクロカーネル(商用),開発終了,,,,扱い済み,1st 2号,配布元のサイトはなくなっている
-215,PS2 Linux,Linux・PlayStation 2用(商用),開発終了,1.0,2002,,扱い済み,1st 2号、1st 3号,Linuxディストリビューション。既刊で扱ったため例外として収録
-216,VMware ESX Server,ハイパーバイザー(商用),商用(継続),,,https://www.vmware.com/,扱い済み,1st 2号,現在は VMware ESXi
-217,THEOS,マルチユーザーOS(商用),未確認,,,http://www.theos-software.com/,扱い済み,1st 2号、1st 5号,
-218,BANYAN VINES,ネットワークOS(商用),開発終了,,,,扱い済み,1st 2号、1st 7号、1st 7.5号、1st 8号,
-219,DASCOM AD,Unix(商用),開発終了,,,,扱い済み,1st 2号、1st 7号,
-220,SONY NEWS-OS,Unix・ソニー NEWS用(商用),開発終了,,,,扱い済み,1st 2号、1st 7号,
-221,NEC EWS-UX(UX/4800),Unix・NEC EWS4800用(商用),開発終了,,,,扱い済み,1st 2号,
-222,FreeBSD,BSD,活発,,,https://www.freebsd.org/,扱い済み,1st 3号,BSD系。既刊で扱ったため例外として収録
-223,NetBSD,BSD,活発,,,https://www.netbsd.org/,扱い済み,1st 3号、1st 11号,BSD系。既刊で扱ったため例外として収録
-224,OpenBSD,BSD,活発,,,https://www.openbsd.org/,扱い済み,1st 3号,BSD系。既刊で扱ったため例外として収録
-225,Fedora,Linux,活発,,,https://fedoraproject.org/,扱い済み,1st 3号,Linuxディストリビューション。既刊で扱ったため例外として収録
-226,openSUSE(SuSE Linux),Linux,活発,,,https://www.opensuse.org/,扱い済み,1st 3号,Linuxディストリビューション。既刊で扱ったため例外として収録
-227,Ubuntu,Linux,活発,,,https://ubuntu.com/,扱い済み,1st 3号,Linuxディストリビューション。既刊で扱ったため例外として収録
-228,CentOS,Linux,開発終了,,,https://www.centos.org/,扱い済み,1st 3号,Linuxディストリビューション。既刊で扱ったため例外として収録。CentOS Linux は2024年6月に終了(後継は CentOS Stream)
-229,KNOPPIX,Linux,未確認,,,https://www.knopper.net/knoppix/,扱い済み,1st 3号,Linuxディストリビューション。既刊で扱ったため例外として収録
-230,NetWare,ネットワークOS・Novell(商用),開発終了,6.5 SP8,2009,,扱い済み,1st 3号,後継はLinuxベースの OES
-231,超漢字,BTRON系(商用),未確認,,,https://www.chokanji.com/,扱い済み,1st 3号、1st 4号,
-232,PTOS,業務用OS・東芝(商用),開発終了,,,,扱い済み,1st 3号,
-233,AelixOS,ホビー,停滞,,,http://web.tiscali.it/aelix/,扱い済み,1st 3号,
-234,artesia,ホビー(日本),停滞,,,http://artesia.sourceforge.jp/,扱い済み,1st 3号,
-235,あさがおOS,ホビー(日本),停滞,,,http://sourceforge.jp/projects/asagao-os/,扱い済み,1st 3号,
-236,Barbux,ホビー,停滞,,,https://sourceforge.net/projects/barbux/,扱い済み,1st 3号,
-237,blairOS,ホビー(OSKitベース),停滞,,,https://sourceforge.net/projects/blairos/,扱い済み,1st 3号,
-238,BOS(Basic Operating System),ホビー,停滞,,,https://sourceforge.net/projects/bos/,扱い済み,1st 3号,
-239,BozOS,ホビー,停滞,,,http://bozos.sourceforge.net/,扱い済み,1st 3号,
-240,BRiX,ホビー,停滞,,,http://brix-os.sourceforge.net/,扱い済み,1st 3号,
-241,ContOS,研究(日本),停滞,,,,扱い済み,1st 3号,
-242,CORON,ホビー(日本),開発終了,,,https://sites.google.com/site/yikemac/creoergosum/coron,扱い済み,1st 3号,作者の目標まで作って完結
-243,DarkOS,ホビー,停滞,,,,扱い済み,1st 3号,
-244,DROPS,研究(L4ベース),開発終了,,,http://os.inf.tu-dresden.de/drops/,扱い済み,1st 3号,後継の L4Re / Fiasco は一覧にあり
-245,FDOS,ホビー(DOS),停滞,,,https://sourceforge.net/projects/fdosx86/,扱い済み,1st 3号,
-246,FRITZOS,ホビー,停滞,,,https://sourceforge.net/projects/fritzos/,扱い済み,1st 3号,
-247,Hanoi,ホビー(ハノイの塔を解くだけのOS),停滞,,,http://www.kernelthread.com/hanoi/,扱い済み,1st 3号,
-248,Idioma,ホビー,停滞,,,https://sourceforge.net/projects/idioma/,扱い済み,1st 3号,
-249,JxOS,研究(Java),停滞,,,http://www4.cs.fau.de/Projects/JX/,扱い済み,1st 3号,
-250,KnasOS,ホビー,停滞,,,https://sourceforge.net/projects/knasos/,扱い済み,1st 3号,
-251,KOS,ホビー,停滞,,,https://sourceforge.net/projects/kicer-kos/,扱い済み,1st 3号,
-252,Moubius,ホビー,停滞,,,http://mobius.sourceforge.net/,扱い済み,1st 3号,
-253,unununium,ホビー,停滞,,,https://sourceforge.net/projects/uuu/,扱い済み,1st 3号,
-254,ZETA,BeOS系デスクトップ(商用),開発終了,1.5,(未確認),,扱い済み,1st 4号,2007年に販売終了
-255,OS-9000,RTOS(商用),商用(継続),,,https://www.microware.com/,扱い済み,1st 4号,現在は OS-9 に統合
-256,gOS,Linux,開発終了,,,,扱い済み,1st 4号,Linuxディストリビューション。既刊で扱ったため例外として収録
-257,PC-BSD,BSD,開発終了,,,,扱い済み,1st 4号,BSD系。既刊で扱ったため例外として収録。TrueOS に改名後、開発終了
-258,BugOS,ホビー,停滞,,,http://bugos.nop.hu/,扱い済み,1st 4号,
-259,POSYSOS,ホビー,停滞,,,http://posysos.sourceforge.net/,扱い済み,1st 4号,
-260,proolix,ホビー(8086向けPOSIX),停滞,,,https://github.com/prool/proolix,扱い済み,1st 4号,
-261,Roadrunner/pk,ホビー,停滞,,,https://github.com/fwmiller/roadrunner,扱い済み,1st 4号,
-262,ScaraOS,ホビー,停滞,,,http://www.scaramanga.co.uk/scaraOS/,扱い済み,1st 4号,
-263,Shag/OS,ホビー,停滞,,,http://www.csh.rit.edu/~shaggy/shagos.html,扱い済み,1st 4号,
-264,SmuglyOS,ホビー,停滞,,,http://smuglyos.sourceforge.net/,扱い済み,1st 4号,
-265,SORA,ホビー(日本),停滞,,,http://www24.atwiki.jp/soramemo/,扱い済み,1st 4号,
-266,Spoon,ホビー,停滞,,,https://github.com/blanham/spoon,扱い済み,1st 4号,
-267,SunriseOS,ホビー,停滞,,,,扱い済み,1st 4号,
-268,threx,ホビー,停滞,,,https://sourceforge.net/projects/therx/,扱い済み,1st 4号,
-269,TriangleOS,ホビー,停滞,,,,扱い済み,1st 4号,
-270,ZOFTOS,ホビー,停滞,,,http://zoftos.sourceforge.net/,扱い済み,1st 4号,
-271,µnOS,ホビー,停滞,,,,扱い済み,1st 4号,
-272,MDF,ホビー,停滞,,,https://sourceforge.net/projects/dronix/,扱い済み,1st 5号,
-273,PJOS,ホビー,停滞,,,https://sourceforge.net/projects/pjos/,扱い済み,1st 5号,
-274,RadiOS,ホビー,停滞,,,https://sourceforge.net/projects/radios/,扱い済み,1st 5号,
-275,Tesoro OS,ホビー,停滞,,,https://sourceforge.net/projects/tesoro/,扱い済み,1st 5号,
-276,TizOz OS,ホビー,停滞,,,https://sourceforge.net/projects/tizozos/,扱い済み,1st 5号,
-277,tOfuS,ホビー,停滞,,,https://sourceforge.net/projects/tofus/,扱い済み,1st 5号,
-278,trinary,ホビー,停滞,,,https://sourceforge.net/projects/trinary/,扱い済み,1st 5号,
-279,trion,ホビー,停滞,,,https://sourceforge.net/projects/trion/,扱い済み,1st 5号,
-280,TyrOS,ホビー,停滞,,,https://sourceforge.net/projects/tyros/,扱い済み,1st 5号,
-281,bgbsystem,ホビー,停滞,,,https://sourceforge.net/projects/bgb-sys/,扱い済み,1st 5号,
-282,Torison,ホビー,停滞,,,http://www.torsion.org/,扱い済み,1st 5号,
-283,SARTORIS,ホビー(マイクロカーネル),停滞,,,http://sartoris.sourceforge.net/,扱い済み,1st 5号,
-284,Viridis,ホビー,停滞,,,https://sourceforge.net/projects/viridis/,扱い済み,1st 5号,
-285,VSTa,マイクロカーネル(QNX風),停滞,1.6.8,,http://www.vsta.org/,扱い済み,1st 5.5号,
-286,MikeOS,ホビー(16ビット・アセンブリ),停滞,4.7,2022-04-09,http://mikeos.sourceforge.net/,扱い済み,1st 5.5号,
-287,DSLinux,Linux(ニンテンドーDS用),停滞,,,https://www.dslinux.org/,扱い済み,1st 5.5号,Linux。既刊で扱ったため例外として収録
-288,HOUSE,研究(Haskell),停滞,,,http://programatica.cs.pdx.edu/House/,扱い済み,1st 6号,
-289,infortus-os,ホビー,停滞,,,http://infortus-os.sourceforge.net/,扱い済み,1st 6.5号,
-290,2/OS,Linux(Wine搭載),停滞,,,http://meos.sourceforge.net/,扱い済み,1st 7号,Linuxディストリビューション。既刊で扱ったため例外として収録
-291,classios,ホビー(商用版あり),停滞,,,https://tattsoft.com/,扱い済み,1st 7号,
-292,JNode,Java製OS,停滞,,,https://github.com/jnode/jnode,扱い済み,1st 7号,
-293,Lisp Operating System(losak),Lisp OS,停滞,,,http://losak.sourceforge.net/,扱い済み,1st 7号,
-294,LynxOS,RTOS(商用),商用(継続),,,https://www.lynx.com/,扱い済み,1st 7号,
-295,東芝 日本語UX/386,Unix・東芝(商用),開発終了,,,,扱い済み,1st 7号,
-296,EPSON PC-286用 日本語Disk BASIC,Disk BASIC・エプソン(商用),開発終了,,,,扱い済み,1st 7号,
-297,Symobi,RTOS・マイクロカーネル(商用),未確認,,,http://www.symobi.com/,扱い済み,1st 7.5号,
-298,AIX,Unix・IBM(商用),商用(継続),,,https://www.ibm.com/products/aix,扱い済み,1st 8号、1st 11号,大手の商用Unix。既刊で扱ったため例外として収録
-299,Coherent,Unix互換・Mark Williams(商用),開発終了,4.2.10,,,扱い済み,1st 8号,2015年にソースコードが公開された
-300,BSD/OS,BSD(商用),開発終了,,,,扱い済み,1st 8号,BSD系。既刊で扱ったため例外として収録
-301,Tru64 UNIX(Digital UNIX),Unix・DEC/HP(商用),開発終了,5.1B-6,,,扱い済み,1st 8号,大手の商用Unix。既刊で扱ったため例外として収録。販売・サポートとも終了
-302,IRIX,Unix・SGI(商用),開発終了,6.5.30,2006,,扱い済み,1st 8号、2nd 9号,販売・サポートとも終了
-303,OS/400(IBM i),IBMミッドレンジ機のOS(商用),商用(継続),,,https://www.ibm.com/products/ibm-i,扱い済み,1st 8号,大手の商用OS。既刊で扱ったため例外として収録。現在は IBM i
-304,Mac OS X(macOS),デスクトップ・Apple(商用),商用(継続),,,https://www.apple.com/macos/,扱い済み,1st 9号,MacのOS。既刊で扱ったため例外として収録
-305,Cisco IOS(IOU/IOL),ネットワーク機器のOS・Cisco(商用),商用(継続),,,,扱い済み,1st 9号,既刊では、Unix上で動かすエミュレータ版(IOU/IOL)を扱った
-306,Arcrascent,ホビー(日本),停滞,,,https://sites.google.com/site/arcrascent/home,扱い済み,1st 10号,
-307,Q-OS,ホビー(64ビット),更新少なめ,v0.06-alpha,2015-12-09,https://github.com/raphydaphy/Q-Operating-System,扱い済み,1st 10号,
-308,HP-UX,Unix・HP(商用),開発終了,11i v3,,,扱い済み,1st 11号,大手の商用Unix。既刊で扱ったため例外として収録。11i v3 のサポートは2025年末で終了
-309,CryptoSlax,Linux(マイニング専用),停滞,,,,扱い済み,1st 12号,Linuxディストリビューション。既刊で扱ったため例外として収録
-310,ethOS,Linux・マイニング専用(商用),未確認,,,,扱い済み,1st 12号,Linuxディストリビューション。既刊で扱ったため例外として収録
-311,Hive OS,Linux・マイニング専用(商用),商用(継続),,,https://hiveon.com/os/,扱い済み,1st 12号,Linuxディストリビューション。既刊で扱ったため例外として収録
-312,SimpleMining OS,Linux・マイニング専用(商用),未確認,,,,扱い済み,1st 12号,Linuxディストリビューション。既刊で扱ったため例外として収録
-313,PiMP OS,Linux・マイニング専用(商用),未確認,,,,扱い済み,1st 12号,Linuxディストリビューション。既刊で扱ったため例外として収録
-314,Afros,Atari TOS互換(FreeMiNTのディストリビューション),未確認,,,https://aranym.github.io/afros.html,扱い済み,2nd 2号,ARAnyM(エミュレータ)で動かす配布物
-315,BoneOS,ホビー,停滞,,,,扱い済み,2nd 3号,リポジトリは見つからなくなっている
-316,CactusOS,ホビー,停滞,V1.2,2020-11-09,https://github.com/Remco123/CactusOS,扱い済み,2nd 3号,
-317,KSOS,ホビー(教育),停滞,v1.0.0,2020-04-30,https://github.com/acmiitr/KSOS,扱い済み,2nd 3号,
-318,dennix,ホビー(Unix風),停滞,dennix-0.8,2023-05-13,https://github.com/dennis95/dennix,扱い済み,2nd 3号,
-319,oudadOS,ホビー(教育),停滞,v0.0.1,2017-03-03,https://github.com/Lekssays/oudadOS,扱い済み,2nd 3号,
-320,EOTA,ホビー(日本),停滞,,2017,https://www.rbt.his.u-fukui.ac.jp/~naniwa/comp/OS/index.html,扱い済み,2nd 7号,
-321,OS5,ホビー(日本),停滞,,,https://github.com/cupnes/os5,扱い済み,2nd 7号,
-322,FruityOrange,ホビー,停滞,,,https://sourceforge.net/projects/fruityorange/,扱い済み,2nd 7号,
-323,LF-OS,ホビー(amd64),活発,,,https://praios.lf-net.org/littlefox/lf-os_amd64,扱い済み,2nd 7号,
-324,Lisbon OS Project,ホビー,停滞,,,,扱い済み,2nd 7号,
-325,Manu OS,ホビー,停滞,,,,扱い済み,2nd 7号,
-326,PDOS,DOS互換(パブリックドメイン),更新少なめ,,,http://www.pdos.org/,扱い済み,2nd 7号,
-327,Vanadium OS,ホビー,停滞,v1.4.1,2018-02-13,https://github.com/p-durlej/newsys,扱い済み,2nd 7号,
-328,ClearPath OS 2200,メインフレームOS・Unisys(商用),商用(継続),,,,扱い済み,2nd 8号,大手の商用OS。既刊で扱ったため例外として収録。無償のExpress版は提供終了
-329,Singularity,研究(Microsoft Research),停滞,RDK 2.0,,https://github.com/dz333n/Singularity-OS,扱い済み,2nd 9号,
-330,UCSD p-System,Pascal処理系を含むOS(商用),開発終了,,,,扱い済み,2nd 9号,
-331,A/UX,Unix・Apple(商用),開発終了,3.1.1,,,扱い済み,2nd 9号,
-332,MicrOS,ホビー(教育),停滞,1.2.0,2022-02-07,https://github.com/skni-kod/MicrOS,扱い済み,2nd 11号,
-333,Cave-Like Operating System(cavOS),ホビー(amd64),活発,,,https://github.com/malwarepad/cavOS,扱い済み,2nd 11号,
-334,profanOS,ホビー(i386),活発,latest,2026-11-04,https://github.com/elydre/profanOS,扱い済み,2nd 11号,
-335,XenevaOS,ホビー(x86_64/ARM64),活発,xenevaos-ui-alpha-0.2,2026-04-29,https://github.com/manaskamal/XenevaOS,扱い済み,2nd 11号,
-336,GreenteaOS,ホビー,更新少なめ,,,https://github.com/GreenteaOS,扱い済み,2nd 11号,
-337,Darwin,Unix(Apple),開発終了,8.0.1,2005,,扱い済み,2nd 10号,単体で起動できる配布は8.0.1が最後。系統のPureDarwinは一覧にあり
-338,GeekOS,教育用,停滞,,,https://geekos.sourceforge.net/,未扱い,,既刊では未扱い。調査で拾えていなかったので追加。2008年以降の版は GitHub(daveho/GeekOS)にある
+208,zedBSD(Kei/zedBSD),独自カーネル(POSIX、BSD由来ではない),活発,nightly-498,2026-12-05,https://github.com/awemorris/zedBSD,扱い済み,3rd 2号,
+209,RenkuOS,デスクトップ(BeOS互換、Haikuのフォーク),活発,nightly(build00109),2026-12-04,https://renkuos.org/,系統は扱い済み,Haikuのフォーク(Haikuを扱い済み),
+210,LiberNT,デスクトップ(Windows互換、ReactOSのフォーク),活発,nt10.0-046,2026-11-30(タグ),https://libernt.com/,系統は扱い済み,ReactOSのフォーク(ReactOSを扱い済み),
+211,EmuTOS,Atari ST互換(TOSの置き換え),活発,1.4,2025-06-07,https://emutos.sourceforge.io/,未扱い,,
+212,AT-DOS,DOS互換(16ビットプロテクトモード、架空の歴史),活発,v6.5,2026-12-05,https://github.com/chaos7x/alt-dos,系統は扱い済み,DOS互換(FreeDOSを扱い済み),
+213,HamsterOS,ホビー(386、フロッピー1枚のGUI),未確認,Free PC Beta 3,(未確認),https://meanhamster.com/products/hamsteros,未扱い,,
+214,PowerOS,デスクトップ(AmigaOS風、Zig、ESP32・Raspberry Pi),活発,v0.21,2026-11-02(タグ),https://github.com/cycl0ne/poweros_esp32,未扱い,,
+215,64-dem,ホビー(x86-64),活発,(リリースなし),,https://github.com/itay-insert/64-dem,未扱い,,
+216,Veda,マイクロカーネル(Rust、音声エージェント内蔵),活発,(リリースなし),,https://www.vedaos.org/,未扱い,,
+217,UnixWare,Unix・SVR5系(商用),商用(継続),7.1.4,(未確認),https://www.xinuos.com/,扱い済み,1st 1号、1st 3号,
+218,SSS-PC,研究(並列分散OS),停滞,,,http://www.ssspc.org/,扱い済み,1st 1号,
+219,SkyOS,デスクトップ・独自(商用),開発終了,5.0 ベータ,(未確認),http://www.skyos.org/,扱い済み,1st 1号,開発終了後、最後のベータ版が無償公開された
+220,OS/2・eComStation,OS/2系デスクトップ(商用),開発終了,eComStation 2.1,2011,http://www.ecomstation.com/,扱い済み,1st 1号、1st 4号、2nd 5号,後継はArcaOS
+221,Jaluna-1/ChorusOS,RTOS・マイクロカーネル(商用),開発終了,,,,扱い済み,1st 2号,配布元のサイトはなくなっている
+222,PS2 Linux,Linux・PlayStation 2用(商用),開発終了,1.0,2002,,扱い済み,1st 2号、1st 3号,Linuxディストリビューション。既刊で扱ったため例外として収録
+223,VMware ESX Server,ハイパーバイザー(商用),商用(継続),,,https://www.vmware.com/,扱い済み,1st 2号,現在は VMware ESXi
+224,THEOS,マルチユーザーOS(商用),未確認,,,http://www.theos-software.com/,扱い済み,1st 2号、1st 5号,
+225,BANYAN VINES,ネットワークOS(商用),開発終了,,,,扱い済み,1st 2号、1st 7号、1st 7.5号、1st 8号,
+226,DASCOM AD,Unix(商用),開発終了,,,,扱い済み,1st 2号、1st 7号,
+227,SONY NEWS-OS,Unix・ソニー NEWS用(商用),開発終了,,,,扱い済み,1st 2号、1st 7号,
+228,NEC EWS-UX(UX/4800),Unix・NEC EWS4800用(商用),開発終了,,,,扱い済み,1st 2号,
+229,FreeBSD,BSD,活発,,,https://www.freebsd.org/,扱い済み,1st 3号,BSD系。既刊で扱ったため例外として収録
+230,NetBSD,BSD,活発,,,https://www.netbsd.org/,扱い済み,1st 3号、1st 11号,BSD系。既刊で扱ったため例外として収録
+231,OpenBSD,BSD,活発,,,https://www.openbsd.org/,扱い済み,1st 3号,BSD系。既刊で扱ったため例外として収録
+232,Fedora,Linux,活発,,,https://fedoraproject.org/,扱い済み,1st 3号,Linuxディストリビューション。既刊で扱ったため例外として収録
+233,openSUSE(SuSE Linux),Linux,活発,,,https://www.opensuse.org/,扱い済み,1st 3号,Linuxディストリビューション。既刊で扱ったため例外として収録
+234,Ubuntu,Linux,活発,,,https://ubuntu.com/,扱い済み,1st 3号,Linuxディストリビューション。既刊で扱ったため例外として収録
+235,CentOS,Linux,開発終了,,,https://www.centos.org/,扱い済み,1st 3号,Linuxディストリビューション。既刊で扱ったため例外として収録。CentOS Linux は2024年6月に終了(後継は CentOS Stream)
+236,KNOPPIX,Linux,未確認,,,https://www.knopper.net/knoppix/,扱い済み,1st 3号,Linuxディストリビューション。既刊で扱ったため例外として収録
+237,NetWare,ネットワークOS・Novell(商用),開発終了,6.5 SP8,2009,,扱い済み,1st 3号,後継はLinuxベースの OES
+238,超漢字,BTRON系(商用),未確認,,,https://www.chokanji.com/,扱い済み,1st 3号、1st 4号,
+239,PTOS,業務用OS・東芝(商用),開発終了,,,,扱い済み,1st 3号,
+240,AelixOS,ホビー,停滞,,,http://web.tiscali.it/aelix/,扱い済み,1st 3号,
+241,artesia,ホビー(日本),停滞,,,http://artesia.sourceforge.jp/,扱い済み,1st 3号,
+242,あさがおOS,ホビー(日本),停滞,,,http://sourceforge.jp/projects/asagao-os/,扱い済み,1st 3号,
+243,Barbux,ホビー,停滞,,,https://sourceforge.net/projects/barbux/,扱い済み,1st 3号,
+244,blairOS,ホビー(OSKitベース),停滞,,,https://sourceforge.net/projects/blairos/,扱い済み,1st 3号,
+245,BOS(Basic Operating System),ホビー,停滞,,,https://sourceforge.net/projects/bos/,扱い済み,1st 3号,
+246,BozOS,ホビー,停滞,,,http://bozos.sourceforge.net/,扱い済み,1st 3号,
+247,BRiX,ホビー,停滞,,,http://brix-os.sourceforge.net/,扱い済み,1st 3号,
+248,ContOS,研究(日本),停滞,,,,扱い済み,1st 3号,
+249,CORON,ホビー(日本),開発終了,,,https://sites.google.com/site/yikemac/creoergosum/coron,扱い済み,1st 3号,作者の目標まで作って完結
+250,DarkOS,ホビー,停滞,,,,扱い済み,1st 3号,
+251,DROPS,研究(L4ベース),開発終了,,,http://os.inf.tu-dresden.de/drops/,扱い済み,1st 3号,後継の L4Re / Fiasco は一覧にあり
+252,FDOS,ホビー(DOS),停滞,,,https://sourceforge.net/projects/fdosx86/,扱い済み,1st 3号,
+253,FRITZOS,ホビー,停滞,,,https://sourceforge.net/projects/fritzos/,扱い済み,1st 3号,
+254,Hanoi,ホビー(ハノイの塔を解くだけのOS),停滞,,,http://www.kernelthread.com/hanoi/,扱い済み,1st 3号,
+255,Idioma,ホビー,停滞,,,https://sourceforge.net/projects/idioma/,扱い済み,1st 3号,
+256,JxOS,研究(Java),停滞,,,http://www4.cs.fau.de/Projects/JX/,扱い済み,1st 3号,
+257,KnasOS,ホビー,停滞,,,https://sourceforge.net/projects/knasos/,扱い済み,1st 3号,
+258,KOS,ホビー,停滞,,,https://sourceforge.net/projects/kicer-kos/,扱い済み,1st 3号,
+259,Moubius,ホビー,停滞,,,http://mobius.sourceforge.net/,扱い済み,1st 3号,
+260,unununium,ホビー,停滞,,,https://sourceforge.net/projects/uuu/,扱い済み,1st 3号,
+261,ZETA,BeOS系デスクトップ(商用),開発終了,1.5,(未確認),,扱い済み,1st 4号,2007年に販売終了
+262,OS-9000,RTOS(商用),商用(継続),,,https://www.microware.com/,扱い済み,1st 4号,現在は OS-9 に統合
+263,gOS,Linux,開発終了,,,,扱い済み,1st 4号,Linuxディストリビューション。既刊で扱ったため例外として収録
+264,PC-BSD,BSD,開発終了,,,,扱い済み,1st 4号,BSD系。既刊で扱ったため例外として収録。TrueOS に改名後、開発終了
+265,BugOS,ホビー,停滞,,,http://bugos.nop.hu/,扱い済み,1st 4号,
+266,POSYSOS,ホビー,停滞,,,http://posysos.sourceforge.net/,扱い済み,1st 4号,
+267,proolix,ホビー(8086向けPOSIX),停滞,,,https://github.com/prool/proolix,扱い済み,1st 4号,
+268,Roadrunner/pk,ホビー,停滞,,,https://github.com/fwmiller/roadrunner,扱い済み,1st 4号,
+269,ScaraOS,ホビー,停滞,,,http://www.scaramanga.co.uk/scaraOS/,扱い済み,1st 4号,
+270,Shag/OS,ホビー,停滞,,,http://www.csh.rit.edu/~shaggy/shagos.html,扱い済み,1st 4号,
+271,SmuglyOS,ホビー,停滞,,,http://smuglyos.sourceforge.net/,扱い済み,1st 4号,
+272,SORA,ホビー(日本),停滞,,,http://www24.atwiki.jp/soramemo/,扱い済み,1st 4号,
+273,Spoon,ホビー,停滞,,,https://github.com/blanham/spoon,扱い済み,1st 4号,
+274,SunriseOS,ホビー,停滞,,,,扱い済み,1st 4号,
+275,threx,ホビー,停滞,,,https://sourceforge.net/projects/therx/,扱い済み,1st 4号,
+276,TriangleOS,ホビー,停滞,,,,扱い済み,1st 4号,
+277,ZOFTOS,ホビー,停滞,,,http://zoftos.sourceforge.net/,扱い済み,1st 4号,
+278,µnOS,ホビー,停滞,,,,扱い済み,1st 4号,
+279,MDF,ホビー,停滞,,,https://sourceforge.net/projects/dronix/,扱い済み,1st 5号,
+280,PJOS,ホビー,停滞,,,https://sourceforge.net/projects/pjos/,扱い済み,1st 5号,
+281,RadiOS,ホビー,停滞,,,https://sourceforge.net/projects/radios/,扱い済み,1st 5号,
+282,Tesoro OS,ホビー,停滞,,,https://sourceforge.net/projects/tesoro/,扱い済み,1st 5号,
+283,TizOz OS,ホビー,停滞,,,https://sourceforge.net/projects/tizozos/,扱い済み,1st 5号,
+284,tOfuS,ホビー,停滞,,,https://sourceforge.net/projects/tofus/,扱い済み,1st 5号,
+285,trinary,ホビー,停滞,,,https://sourceforge.net/projects/trinary/,扱い済み,1st 5号,
+286,trion,ホビー,停滞,,,https://sourceforge.net/projects/trion/,扱い済み,1st 5号,
+287,TyrOS,ホビー,停滞,,,https://sourceforge.net/projects/tyros/,扱い済み,1st 5号,
+288,bgbsystem,ホビー,停滞,,,https://sourceforge.net/projects/bgb-sys/,扱い済み,1st 5号,
+289,Torison,ホビー,停滞,,,http://www.torsion.org/,扱い済み,1st 5号,
+290,SARTORIS,ホビー(マイクロカーネル),停滞,,,http://sartoris.sourceforge.net/,扱い済み,1st 5号,
+291,Viridis,ホビー,停滞,,,https://sourceforge.net/projects/viridis/,扱い済み,1st 5号,
+292,VSTa,マイクロカーネル(QNX風),停滞,1.6.8,,http://www.vsta.org/,扱い済み,1st 5.5号,
+293,MikeOS,ホビー(16ビット・アセンブリ),停滞,4.7,2022-04-09,http://mikeos.sourceforge.net/,扱い済み,1st 5.5号,
+294,DSLinux,Linux(ニンテンドーDS用),停滞,,,https://www.dslinux.org/,扱い済み,1st 5.5号,Linux。既刊で扱ったため例外として収録
+295,HOUSE,研究(Haskell),停滞,,,http://programatica.cs.pdx.edu/House/,扱い済み,1st 6号,
+296,infortus-os,ホビー,停滞,,,http://infortus-os.sourceforge.net/,扱い済み,1st 6.5号,
+297,2/OS,Linux(Wine搭載),停滞,,,http://meos.sourceforge.net/,扱い済み,1st 7号,Linuxディストリビューション。既刊で扱ったため例外として収録
+298,classios,ホビー(商用版あり),停滞,,,https://tattsoft.com/,扱い済み,1st 7号,
+299,JNode,Java製OS,停滞,,,https://github.com/jnode/jnode,扱い済み,1st 7号,
+300,Lisp Operating System(losak),Lisp OS,停滞,,,http://losak.sourceforge.net/,扱い済み,1st 7号,
+301,LynxOS,RTOS(商用),商用(継続),,,https://www.lynx.com/,扱い済み,1st 7号,
+302,東芝 日本語UX/386,Unix・東芝(商用),開発終了,,,,扱い済み,1st 7号,
+303,EPSON PC-286用 日本語Disk BASIC,Disk BASIC・エプソン(商用),開発終了,,,,扱い済み,1st 7号,
+304,Symobi,RTOS・マイクロカーネル(商用),未確認,,,http://www.symobi.com/,扱い済み,1st 7.5号,
+305,AIX,Unix・IBM(商用),商用(継続),,,https://www.ibm.com/products/aix,扱い済み,1st 8号、1st 11号,大手の商用Unix。既刊で扱ったため例外として収録
+306,Coherent,Unix互換・Mark Williams(商用),開発終了,4.2.10,,,扱い済み,1st 8号,2015年にソースコードが公開された
+307,BSD/OS,BSD(商用),開発終了,,,,扱い済み,1st 8号,BSD系。既刊で扱ったため例外として収録
+308,Tru64 UNIX(Digital UNIX),Unix・DEC/HP(商用),開発終了,5.1B-6,,,扱い済み,1st 8号,大手の商用Unix。既刊で扱ったため例外として収録。販売・サポートとも終了
+309,IRIX,Unix・SGI(商用),開発終了,6.5.30,2006,,扱い済み,1st 8号、2nd 9号,販売・サポートとも終了
+310,OS/400(IBM i),IBMミッドレンジ機のOS(商用),商用(継続),,,https://www.ibm.com/products/ibm-i,扱い済み,1st 8号,大手の商用OS。既刊で扱ったため例外として収録。現在は IBM i
+311,Mac OS X(macOS),デスクトップ・Apple(商用),商用(継続),,,https://www.apple.com/macos/,扱い済み,1st 9号,MacのOS。既刊で扱ったため例外として収録
+312,Cisco IOS(IOU/IOL),ネットワーク機器のOS・Cisco(商用),商用(継続),,,,扱い済み,1st 9号,既刊では、Unix上で動かすエミュレータ版(IOU/IOL)を扱った
+313,Arcrascent,ホビー(日本),停滞,,,https://sites.google.com/site/arcrascent/home,扱い済み,1st 10号,
+314,Q-OS,ホビー(64ビット),更新少なめ,v0.06-alpha,2015-12-09,https://github.com/raphydaphy/Q-Operating-System,扱い済み,1st 10号,
+315,HP-UX,Unix・HP(商用),開発終了,11i v3,,,扱い済み,1st 11号,大手の商用Unix。既刊で扱ったため例外として収録。11i v3 のサポートは2025年末で終了
+316,CryptoSlax,Linux(マイニング専用),停滞,,,,扱い済み,1st 12号,Linuxディストリビューション。既刊で扱ったため例外として収録
+317,ethOS,Linux・マイニング専用(商用),未確認,,,,扱い済み,1st 12号,Linuxディストリビューション。既刊で扱ったため例外として収録
+318,Hive OS,Linux・マイニング専用(商用),商用(継続),,,https://hiveon.com/os/,扱い済み,1st 12号,Linuxディストリビューション。既刊で扱ったため例外として収録
+319,SimpleMining OS,Linux・マイニング専用(商用),未確認,,,,扱い済み,1st 12号,Linuxディストリビューション。既刊で扱ったため例外として収録
+320,PiMP OS,Linux・マイニング専用(商用),未確認,,,,扱い済み,1st 12号,Linuxディストリビューション。既刊で扱ったため例外として収録
+321,Afros,Atari TOS互換(FreeMiNTのディストリビューション),未確認,,,https://aranym.github.io/afros.html,扱い済み,2nd 2号,ARAnyM(エミュレータ)で動かす配布物
+322,BoneOS,ホビー,停滞,,,,扱い済み,2nd 3号,リポジトリは見つからなくなっている
+323,CactusOS,ホビー,停滞,V1.2,2020-11-09,https://github.com/Remco123/CactusOS,扱い済み,2nd 3号,
+324,KSOS,ホビー(教育),停滞,v1.0.0,2020-04-30,https://github.com/acmiitr/KSOS,扱い済み,2nd 3号,
+325,dennix,ホビー(Unix風),停滞,dennix-0.8,2023-05-13,https://github.com/dennis95/dennix,扱い済み,2nd 3号,
+326,oudadOS,ホビー(教育),停滞,v0.0.1,2017-03-03,https://github.com/Lekssays/oudadOS,扱い済み,2nd 3号,
+327,EOTA,ホビー(日本),停滞,,2017,https://www.rbt.his.u-fukui.ac.jp/~naniwa/comp/OS/index.html,扱い済み,2nd 7号,
+328,OS5,ホビー(日本),停滞,,,https://github.com/cupnes/os5,扱い済み,2nd 7号,
+329,FruityOrange,ホビー,停滞,,,https://sourceforge.net/projects/fruityorange/,扱い済み,2nd 7号,
+330,LF-OS,ホビー(amd64),活発,,,https://praios.lf-net.org/littlefox/lf-os_amd64,扱い済み,2nd 7号,
+331,Lisbon OS Project,ホビー,停滞,,,,扱い済み,2nd 7号,
+332,Manu OS,ホビー,停滞,,,,扱い済み,2nd 7号,
+333,PDOS,DOS互換(パブリックドメイン),更新少なめ,,,http://www.pdos.org/,扱い済み,2nd 7号,
+334,Vanadium OS,ホビー,停滞,v1.4.1,2018-02-13,https://github.com/p-durlej/newsys,扱い済み,2nd 7号,
+335,ClearPath OS 2200,メインフレームOS・Unisys(商用),商用(継続),,,,扱い済み,2nd 8号,大手の商用OS。既刊で扱ったため例外として収録。無償のExpress版は提供終了
+336,Singularity,研究(Microsoft Research),停滞,RDK 2.0,,https://github.com/dz333n/Singularity-OS,扱い済み,2nd 9号,
+337,UCSD p-System,Pascal処理系を含むOS(商用),開発終了,,,,扱い済み,2nd 9号,
+338,A/UX,Unix・Apple(商用),開発終了,3.1.1,,,扱い済み,2nd 9号,
+339,MicrOS,ホビー(教育),停滞,1.2.0,2022-02-07,https://github.com/skni-kod/MicrOS,扱い済み,2nd 11号,
+340,Cave-Like Operating System(cavOS),ホビー(amd64),活発,,,https://github.com/malwarepad/cavOS,扱い済み,2nd 11号,
+341,profanOS,ホビー(i386),活発,latest,2026-11-04,https://github.com/elydre/profanOS,扱い済み,2nd 11号,
+342,XenevaOS,ホビー(x86_64/ARM64),活発,xenevaos-ui-alpha-0.2,2026-04-29,https://github.com/manaskamal/XenevaOS,扱い済み,2nd 11号,
+343,GreenteaOS,ホビー,更新少なめ,,,https://github.com/GreenteaOS,扱い済み,2nd 11号,
+344,Darwin,Unix(Apple),開発終了,8.0.1,2005,,扱い済み,2nd 10号,単体で起動できる配布は8.0.1が最後。系統のPureDarwinは一覧にあり
+345,GeekOS,教育用,停滞,,,https://geekos.sourceforge.net/,未扱い,,既刊では未扱い。調査で拾えていなかったので追加。2008年以降の版は GitHub(daveho/GeekOS)にある
