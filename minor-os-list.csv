@@ -36,7 +36,7 @@
 35,ToaruOS,ホビー(独自・Unix風),活発,v3.0.0a1,2026-10-08,https://toaruos.org/,扱い済み,1st 10号,,toaruOS
 36,Managarm,マイクロカーネル(非同期I/O),活発,(リリースなし),,https://managarm.org/,扱い済み,2nd 3号,,Managarm
 37,Essence,ホビー(デスクトップ),更新少なめ,(リリースなし),,https://gitlab.com/nakst/essence,未扱い,,,
-38,HelenOS,マイクロカーネル(マルチサーバ),活発,0.11.2,2021-12-17,https://www.helenos.org/,扱い済み,2nd 2号,,HelenOS
+38,HelenOS,マイクロカーネル(マルチサーバ),活発,0.14.1,2024-05-19,https://www.helenos.org/,扱い済み,2nd 2号,,HelenOS
 39,Sortix,ホビー(Unix風),活発,1.0(1.1は開発中),2016-03,https://sortix.org/,未扱い,,,
 40,skiftOS,ホビー(マイクロカーネル),活発,(リリースなし),,https://skiftos.org/,扱い済み,2nd 3号,,skiftOS
 41,Astral,ホビー(Unix風),活発,2025-11-03,2025-11-03,https://astral-os.org,未扱い,,,
@@ -86,7 +86,7 @@
 85,RuxOS,ユニカーネル(Rust),更新少なめ,RELEASE-v0.1.0,2025-07-23,https://ruxos.syswonder.org,未扱い,,,
 86,PureDarwin,Darwin系(判断保留で収録),活発,20.5,2026-10-17,https://www.puredarwin.org/handbook/_Handbook.html,系統は扱い済み,Darwin系(Darwin 8.0.1を扱い済み)(2nd 10号),,
 87,OpenVMS (VSI),VMS(商用),商用(継続),V9.2-3(x86-64),2024-11-20,https://vmssoftware.com/,扱い済み,2nd 7.5号、2nd 8号,,OpenVMS x86 V9.2-1|OpenVMS(Alpha V8.4-2L2、Student Kit)
-88,QNX,RTOS(商用),商用(継続),SDP 8.0,(未確認),https://blackberry.qnx.com/,扱い済み,1st 1号、1st 3号、1st 4号,,QNX|QNX 6(Neutrino 6.2.1/6.3)|QNX4
+88,QNX,RTOS(商用),商用(継続),SDP 8.0.5,2026-09-16(QNX Everywhere での対応日),https://qnx.software/,扱い済み,1st 1号、1st 3号、1st 4号,SDP 8.0 は、非商用なら無償で使える(myQNX アカウントが必要)。QEMU と Raspberry Pi 4/5 で動くデスクトップ環境(Developer Desktop)もある,QNX|QNX 6(Neutrino 6.2.1/6.3)|QNX4
 89,VxWorks,RTOS(商用),商用(継続),26.03,2026-03-20,https://www.windriver.com/products/vxworks,未扱い,,,
 90,KasperskyOS,マイクロカーネル(商用),商用(継続),Community Edition SDK 1.4,(未確認),https://os.kaspersky.com/,未扱い,,,
 91,Zephyr,RTOS,活発,v4.4.2,2026-08-07,https://www.zephyrproject.org/,未扱い,,,
